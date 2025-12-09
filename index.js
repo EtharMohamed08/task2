@@ -74,7 +74,7 @@ function deleteFile(p) {
       fs.unlinkSync(p);
       return "File deleted successfully";
    
-  } catch (err) {
+  } catch (err) { 
     return "Error: " + err.message;
   }
 }
