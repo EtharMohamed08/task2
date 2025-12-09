@@ -82,7 +82,7 @@ const filePath = path.join(__dirname, "path", "to", "file.txt")
 console.log("q10. deleteFile =", deleteFile(filePath));
 
 //q11
-function createDir(dir){
+function createDir(dir){    
   try {
     fs.mkdirSync(dir, { recursive: true });
     return "Success";
