@@ -1,0 +1,3 @@
+function getdirandfile(path){
+   path.
+}

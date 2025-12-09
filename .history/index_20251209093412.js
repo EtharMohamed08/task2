@@ -1,0 +1,4 @@
+   const path=require(path) ;
+function getdirandfile(paths){
+   path.basename
+}
