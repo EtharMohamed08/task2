@@ -91,14 +91,14 @@ function createDir(dir){
   }
 }
 console.log("q11. " ,createDir("/newfolder"));
-// q13
+// q12
 const EventEmitter = require('events');
 const myEmitter = new EventEmitter();
 myEmitter.on('start', () => {
   console.log('Welcome event triggered!');
 });
 myEmitter.emit('start');
-//q15
+//q13
 const emitter = new EventEmitter();
 emitter.on('login', (username) => {
   console.log(`User logged in: ${username}`);
